@@ -1,0 +1,21 @@
+2026-06-12T06:24:14 | INFO     | ============================================================
+2026-06-12T06:24:14 | INFO     | MLOps Batch Job STARTED
+2026-06-12T06:24:14 | INFO     |   input   : data.csv
+2026-06-12T06:24:14 | INFO     |   config  : config.yaml
+2026-06-12T06:24:14 | INFO     |   output  : metrics.json
+2026-06-12T06:24:14 | INFO     |   log_file: run.log
+2026-06-12T06:24:14 | INFO     | ============================================================
+2026-06-12T06:24:14 | INFO     | Loading config...
+2026-06-12T06:24:14 | INFO     | Config loaded — version='v1', seed=42, window=5
+2026-06-12T06:24:14 | INFO     | NumPy random seed set to 42
+2026-06-12T06:24:14 | INFO     | Loading dataset from 'data.csv'...
+2026-06-12T06:24:14 | INFO     | Dataset loaded — 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-06-12T06:24:14 | INFO     | Computing rolling mean (window=5)...
+2026-06-12T06:24:14 | INFO     | Rolling mean computed — first 4 row(s) are NaN (window warm-up); these are excluded from signal computation.
+2026-06-12T06:24:14 | INFO     | Generating binary signal (1 if close > rolling_mean, else 0)...
+2026-06-12T06:24:14 | INFO     | Signal generated — rows_processed=9996, signal_rate=0.499100 (signals=1: 4989, signals=0: 5007)
+2026-06-12T06:24:14 | INFO     | Metrics written to 'metrics.json'
+2026-06-12T06:24:14 | INFO     | Metrics summary: {"version": "v1", "rows_processed": 9996, "metric": "signal_rate", "value": 0.4991, "latency_ms": 24, "seed": 42, "status": "success"}
+2026-06-12T06:24:14 | INFO     | ============================================================
+2026-06-12T06:24:14 | INFO     | MLOps Batch Job COMPLETED — status=success, latency=24ms
+2026-06-12T06:24:14 | INFO     | ============================================================
